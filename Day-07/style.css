@@ -1,0 +1,43 @@
+
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+p {
+    color: gray;
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+h2 {
+    color: darkgreen;
+    margin-top: 40px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    color: gray;
+    font-size: 18px;
+    margin: 20px;
+}
+
+li::before {
+    content: "★";
+    color: orange;
+    margin-right: 10px;
+}
+
+li:hover {
+    color: blue;
+}

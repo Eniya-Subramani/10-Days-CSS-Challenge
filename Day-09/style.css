@@ -1,0 +1,38 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    color: gray;
+    font-size: 18px;
+}
+
+.ball {
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 60px auto;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(100px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}

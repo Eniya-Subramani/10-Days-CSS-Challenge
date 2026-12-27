@@ -1,0 +1,41 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.hero {
+    background-image: url("https://picsum.photos/1200/500");
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    text-align: center;
+    padding: 100px 30px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: white;
+    font-size: 35px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}

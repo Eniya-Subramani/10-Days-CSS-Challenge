@@ -1,0 +1,17 @@
+
+h1 {
+    color: blue;
+    text-align: center;
+    font-size: 30px;
+}
+
+p {
+    color: gray;
+    text-align: justify;
+    font-size: 18px;
+}
+
+a {
+    color: green;
+    text-decoration: none;
+}
